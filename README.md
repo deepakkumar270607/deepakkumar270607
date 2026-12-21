@@ -95,7 +95,6 @@ Developing a personal AI voice assistant inspired by JARVIS, combining Python, A
 ### Programming Languages
 - Python
 - Solidity
-- HTML
 - SQL / MySQL
 
 ### Cybersecurity & Emerging Technologies
@@ -105,7 +104,7 @@ Developing a personal AI voice assistant inspired by JARVIS, combining Python, A
 - Blockchain Technology
 - Quantum Computing
 - Computer Vision
-- Artificial Intelligence
+
 
 ### Tools & Platforms
 - Git & GitHub
@@ -122,9 +121,9 @@ Developing a personal AI voice assistant inspired by JARVIS, combining Python, A
 - Web Development
 - Blockchain Development
 - AI-powered Applications
-- Cybersecurity Research
-- Startup Development
+- Cybersecurity Researchgit 
 - Product Management
+- Aritificial Intelligence
 
 ---
 
