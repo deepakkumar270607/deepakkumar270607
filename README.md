@@ -105,6 +105,7 @@ Developing a personal AI voice assistant inspired by JARVIS, combining Python, A
 - Quantum Computing
 - Computer Vision
 
+
 ### Tools & Platforms
 - Git & GitHub
 - Visual Studio Code
@@ -120,9 +121,9 @@ Developing a personal AI voice assistant inspired by JARVIS, combining Python, A
 - Web Development
 - Blockchain Development
 - AI-powered Applications
-- Cybersecurity Research
-- Startup Development
+- Cybersecurity Researchgit 
 - Product Management
+- Aritificial Intelligence
 
 ---
 
